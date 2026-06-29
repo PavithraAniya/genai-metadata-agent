@@ -1,6 +1,6 @@
-from connectors.s3_connector import s3Connector
-from services.metadata_extract import MetadataExtractor
-from config.settings import ARCHIVE_FOLDER
+from src.connectors.s3_connector import s3Connector
+from src.services.metadata_extract import MetadataExtractor
+from src.config.settings import ARCHIVE_FOLDER
 
 def lambda_handler(event, context):
     print("==============Metadata agent started===============")
